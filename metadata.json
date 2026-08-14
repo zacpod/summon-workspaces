@@ -1,0 +1,16 @@
+{
+    "KPlugin": {
+        "Id": "summonworkspaces",
+        "Name": "Summon Workspaces",
+        "Description": "Hyprland-style named workspaces summoned to the monitor under the cursor",
+        "Icon": "virtual-desktops",
+        "License": "MIT",
+        "Version": "0.1",
+        "EnabledByDefault": false
+    },
+    "KPackageStructure": "KWin/Script",
+    "X-KDE-ConfigModule": "kwin/effects/configs/kcm_kwin4_genericscripted",
+    "X-Plasma-API": "javascript",
+    "X-Plasma-MainScript": "code/main.js",
+    "X-KWin-Exclude-Listing": false
+}

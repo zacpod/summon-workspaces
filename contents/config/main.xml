@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kcfg xmlns="http://www.kde.org/standards/kcfg/1.0"
+      xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+      xsi:schemaLocation="http://www.kde.org/standards/kcfg/1.0
+                          http://www.kde.org/standards/kcfg/1.0/kcfg.xsd">
+  <kcfgfile name=""/>
+  <group name="">
+    <entry name="workspaces" type="String">
+      <label>Comma-separated workspace names</label>
+      <default>comms,music,notes,scratch</default>
+    </entry>
+    <entry name="moveWindows" type="Bool">
+      <label>Move a workspace's windows to the summoning monitor</label>
+      <default>true</default>
+    </entry>
+    <entry name="activateOnSummon" type="Bool">
+      <label>Focus the top window of a summoned workspace</label>
+      <default>true</default>
+    </entry>
+    <entry name="debug" type="Bool">
+      <label>Log activity to the journal</label>
+      <default>false</default>
+    </entry>
+  </group>
+</kcfg>
